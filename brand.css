@@ -18,6 +18,9 @@
   border-radius: var(--radius-sm);
   background-color: var(--bg-secondary);
 }
+.fas fa-phone-alt{
+   rotate: 90deg;
+}
 
 .back-link:hover {
   background-color: var(--accent-gold-light);
