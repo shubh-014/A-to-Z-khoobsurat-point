@@ -49,10 +49,10 @@ def copy_and_flatten_image(img_path):
 # Mapping from exact folder names to human-readable clean metadata for legacy / existing brands
 brand_info_mapping = {
     " Devri updates": {
-        "name": "DEVRI",
+        "name": "DEVRI BRAND",
         "id": "devri",
         "monogram": "D",
-        "desc": "Devri - premium cotton kurtis, chic tunics, and daily wear collections.",
+        "desc": "Devri Brand - premium cotton kurtis, chic tunics, and daily wear collections.",
         "categories": ["Kurtis", "Contemporary Styles"],
         "invite_link": "https://tr.ee/w-ooWb3Bvz"
     },
@@ -88,6 +88,14 @@ brand_info_mapping = {
         "categories": ["Ethnic Wear", "Festive Wear", "Suits"],
         "invite_link": "https://tr.ee/AfyFfjPuq4"
     },
+    "KUMKUM Suits Updates": {
+        "name": "KUMKUM BRAND",
+        "id": "kumkum-brand",
+        "monogram": "K",
+        "desc": "Kumkum Brand - embroidered tissue silk suits, festive Bandhani sets, and modern printed boutique ensembles.",
+        "categories": ["Suits", "Festive Wear", "Ethnic Wear"],
+        "invite_link": "https://tr.ee/JtK_0dpHNI"
+    },
     "POSH LIBAS": {
         "name": "POSH LIBAS",
         "id": "posh-libas",
@@ -111,6 +119,14 @@ brand_info_mapping = {
         "desc": "STO Brand Suits - artisanal handloom ensembles, woolen suits, and traditional woven collections.",
         "categories": ["Ethnic Wear", "Suits"],
         "invite_link": "https://tr.ee/nRJHPt6wcg"
+    },
+    "STYLAIRE APPARELS": {
+        "name": "STYLAIRE APPARELS",
+        "id": "stylaire-apparels",
+        "monogram": "SA",
+        "desc": "Stylaire Apparels - festive silk suits, intricate zari embroidery, Bandhani accents, and heritage woven Banarasi dupattas.",
+        "categories": ["Suits", "Ethnic Wear", "Festive Wear"],
+        "invite_link": "https://tr.ee/q2tZUmnhiq"
     },
     "SW BRAND UPDATES": {
         "name": "SW BRAND",

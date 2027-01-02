@@ -117,10 +117,246 @@ const partnerBrands = [
     ]
   },
   {
+    "id": "stylaire-apparels",
+    "name": "STYLAIRE APPARELS",
+    "monogram": "SA",
+    "description": "Stylaire Apparels - festive silk suits, intricate zari embroidery, Bandhani accents, and heritage woven Banarasi dupattas.",
+    "categories": [
+      "Suits",
+      "Ethnic Wear",
+      "Festive Wear"
+    ],
+    "whatsappUrl": "https://tr.ee/q2tZUmnhiq",
+    "previews": [
+      "brands_stylaire_apparels_untitled_folder_whatsapp_image_2027-01-01_at_19.56.22.jpeg",
+      "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.51.jpeg",
+      "brands_stylaire_apparels_untitled_folder_4_whatsapp_image_2027-01-01_at_18.57.38.jpeg"
+    ],
+    "posts": [
+      {
+        "id": "stylaire-apparels-post-1",
+        "number": 1,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_whatsapp_image_2027-01-01_at_19.56.22.jpeg",
+          "brands_stylaire_apparels_untitled_folder_whatsapp_image_2027-01-01_at_19.56.22_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_whatsapp_image_2027-01-01_at_19.56.22_2_.jpeg"
+        ],
+        "description": "Festive silk suit featuring delicate gold floral zari vines, an ornate embroidered neckline placket, and a rich Banarasi woven border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%231%0A*Description:*%20Festive%20silk%20suit%20featuring%20delicate%20gold%20floral%20zari%20vines,%20an%20ornate%20embroidered%20neckline%20placket,%20and%20a%20rich%20Banarasi%20woven%20border%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-2",
+        "number": 2,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.51.jpeg",
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.52_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.52.jpeg"
+        ],
+        "description": "Rani pink and royal blue striped zari silk suits styled with an embellished yoke neckline and scalloped embroidered peacock-medallion dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%232%0A*Description:*%20Rani%20pink%20and%20royal%20blue%20striped%20zari%20silk%20suits%20styled%20with%20an%20embellished%20yoke%20neckline%20and%20scalloped%20embroidered%20peacock-medallion%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-3",
+        "number": 3,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_3_whatsapp_image_2027-01-01_at_21.26.11.jpeg",
+          "brands_stylaire_apparels_untitled_folder_3_whatsapp_image_2027-01-01_at_21.26.12.jpeg",
+          "brands_stylaire_apparels_untitled_folder_3_whatsapp_image_2027-01-01_at_21.26.11.jpeg"
+        ],
+        "description": "Rich silk suit set in emerald teal and crimson featuring silver architectural neckline embroidery and a woven wave-motif border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%233%0A*Description:*%20Rich%20silk%20suit%20set%20in%20emerald%20teal%20and%20crimson%20featuring%20silver%20architectural%20neckline%20embroidery%20and%20a%20woven%20wave-motif%20border%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-4",
+        "number": 4,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_4_whatsapp_image_2027-01-01_at_18.57.38.jpeg",
+          "brands_stylaire_apparels_untitled_folder_4_whatsapp_image_2027-01-01_at_18.57.40.jpeg",
+          "brands_stylaire_apparels_untitled_folder_4_whatsapp_image_2027-01-01_at_18.57.41.jpeg"
+        ],
+        "description": "Heritage plum silk suit adorned with multi-color woven shikargah garden panels and an ornate figurative pallu dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%234%0A*Description:*%20Heritage%20plum%20silk%20suit%20adorned%20with%20multi-color%20woven%20shikargah%20garden%20panels%20and%20an%20ornate%20figurative%20pallu%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-5",
+        "number": 5,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_5_whatsapp_image_2027-01-01_at_18.56.17.jpeg",
+          "brands_stylaire_apparels_untitled_folder_5_whatsapp_image_2027-01-01_at_18.56.17_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_5_whatsapp_image_2027-01-01_at_18.56.17_2_.jpeg"
+        ],
+        "description": "Elegant silk suit detailed with fine gold bootis, an intricately embroidered neckline strip, and a royal procession border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%235%0A*Description:*%20Elegant%20silk%20suit%20detailed%20with%20fine%20gold%20bootis,%20an%20intricately%20embroidered%20neckline%20strip,%20and%20a%20royal%20procession%20border%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-6",
+        "number": 6,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.52_2_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.52.jpeg",
+          "brands_stylaire_apparels_untitled_folder_2_whatsapp_image_2027-01-01_at_19.47.52_1_.jpeg"
+        ],
+        "description": "Signature striped zari silk collection close-up highlighting intricate peacock medallion embroidery in royal blue and rani pink shades.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%236%0A*Description:*%20Signature%20striped%20zari%20silk%20collection%20close-up%20highlighting%20intricate%20peacock%20medallion%20embroidery%20in%20royal%20blue%20and%20rani%20pink%20shades."
+      },
+      {
+        "id": "stylaire-apparels-post-7",
+        "number": 7,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_7_whatsapp_image_2027-01-01_at_21.30.28.jpeg",
+          "brands_stylaire_apparels_untitled_folder_3_whatsapp_image_2027-01-01_at_21.30.28_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_7_whatsapp_image_2027-01-01_at_21.30.28_2_.jpeg"
+        ],
+        "description": "Deep berry Bandhani silk suit featuring gold neckline embroidery, a shimmering gota-sequin daman border, and scalloped Bandhej dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%237%0A*Description:*%20Deep%20berry%20Bandhani%20silk%20suit%20featuring%20gold%20neckline%20embroidery,%20a%20shimmering%20gota-sequin%20daman%20border,%20and%20scalloped%20Bandhej%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-8",
+        "number": 8,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_8_whatsapp_image_2027-01-01_at_21.41.21.jpeg",
+          "brands_stylaire_apparels_untitled_folder_8_whatsapp_image_2027-01-01_at_21.41.21_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_8_whatsapp_image_2027-01-01_at_21.41.21.jpeg"
+        ],
+        "description": "Crimson red festive silk suit with paisley zari neckline embroidery paired with a dual-tone woven Banarasi diamond-jaal dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%238%0A*Description:*%20Crimson%20red%20festive%20silk%20suit%20with%20paisley%20zari%20neckline%20embroidery%20paired%20with%20a%20dual-tone%20woven%20Banarasi%20diamond-jaal%20dupatta."
+      },
+      {
+        "id": "stylaire-apparels-post-9",
+        "number": 9,
+        "images": [
+          "brands_stylaire_apparels_untitled_folder_9_whatsapp_image_2027-01-02_at_13.07.10.jpeg",
+          "brands_stylaire_apparels_untitled_folder_9_whatsapp_image_2027-01-02_at_13.07.10_1_.jpeg",
+          "brands_stylaire_apparels_untitled_folder_9_whatsapp_image_2027-01-02_at_13.07.10.jpeg"
+        ],
+        "description": "Peacock blue silk suit showcasing a V-neck embroidered placket with coin accents and a dual-tone bird-motif woven dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20STYLAIRE%20APPARELS%0A*Item:*%20Post%20%239%0A*Description:*%20Peacock%20blue%20silk%20suit%20showcasing%20a%20V-neck%20embroidered%20placket%20with%20coin%20accents%20and%20a%20dual-tone%20bird-motif%20woven%20dupatta."
+      }
+    ]
+  },
+  {
+    "id": "kumkum-brand",
+    "name": "KUMKUM BRAND",
+    "monogram": "K",
+    "description": "Kumkum Brand - embroidered tissue silk suits, festive Bandhani sets, and modern printed boutique ensembles.",
+    "categories": [
+      "Suits",
+      "Festive Wear",
+      "Ethnic Wear"
+    ],
+    "whatsappUrl": "https://tr.ee/JtK_0dpHNI",
+    "previews": [
+      "brands_kumkum_brand_untitled_folder_whatsapp_image_2026-12-31_at_17.58.16.jpeg",
+      "brands_kumkum_brand_untitled_folder_2_whatsapp_image_2027-01-01_at_14.46.02.jpeg",
+      "brands_kumkum_brand_untitled_folder_6_whatsapp_image_2027-01-01_at_14.50.45.jpeg"
+    ],
+    "posts": [
+      {
+        "id": "kumkum-brand-post-1",
+        "number": 1,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_whatsapp_image_2026-12-31_at_17.58.16.jpeg",
+          "brands_kumkum_brand_untitled_folder_whatsapp_image_2026-12-31_at_17.58.17.jpeg",
+          "brands_kumkum_brand_untitled_folder_whatsapp_image_2026-12-31_at_17.58.17_1_.jpeg"
+        ],
+        "description": "Shimmering mauve tissue silk suit with intricate floral zari neckline embroidery and scalloped pearl-sequin border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%231%0A*Description:*%20Shimmering%20mauve%20tissue%20silk%20suit%20with%20intricate%20floral%20zari%20neckline%20embroidery%20and%20scalloped%20pearl-sequin%20border%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-2",
+        "number": 2,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_2_whatsapp_image_2027-01-01_at_14.46.02.jpeg",
+          "brands_kumkum_brand_untitled_folder_2_whatsapp_image_2027-01-01_at_14.46.03.jpeg",
+          "brands_kumkum_brand_untitled_folder_2_whatsapp_image_2027-01-01_at_14.46.03_1_.jpeg"
+        ],
+        "description": "Ivory gold festive suit accented with circular embroidered daman borders, tassel placket, and vibrant magenta-gold printed dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%232%0A*Description:*%20Ivory%20gold%20festive%20suit%20accented%20with%20circular%20embroidered%20daman%20borders,%20tassel%20placket,%20and%20vibrant%20magenta-gold%20printed%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-3",
+        "number": 3,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_3_whatsapp_image_2027-01-01_at_14.43.34.jpeg",
+          "brands_kumkum_brand_untitled_folder_3_whatsapp_image_2027-01-01_at_14.43.35.jpeg",
+          "brands_kumkum_brand_untitled_folder_3_whatsapp_image_2027-01-01_at_14.43.35_1_.jpeg"
+        ],
+        "description": "Vibrant crimson Bandhani silk suit with golden gota lattice neckline embroidery and matching Bandhej dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%233%0A*Description:*%20Vibrant%20crimson%20Bandhani%20silk%20suit%20with%20golden%20gota%20lattice%20neckline%20embroidery%20and%20matching%20Bandhej%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-4",
+        "number": 4,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_4_whatsapp_image_2027-01-01_at_13.40.43.jpeg",
+          "brands_kumkum_brand_untitled_folder_4_whatsapp_image_2027-01-01_at_13.40.44.jpeg",
+          "brands_kumkum_brand_untitled_folder_4_whatsapp_image_2027-01-01_at_13.40.44_1_.jpeg"
+        ],
+        "description": "Blush rose tissue silk suit with delicate floral sequin motifs, embroidered vertical placket, and sheer woven dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%234%0A*Description:*%20Blush%20rose%20tissue%20silk%20suit%20with%20delicate%20floral%20sequin%20motifs,%20embroidered%20vertical%20placket,%20and%20sheer%20woven%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-5",
+        "number": 5,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_5_whatsapp_image_2026-12-31_at_15.03.57.jpeg",
+          "brands_kumkum_brand_untitled_folder_5_whatsapp_image_2026-12-31_at_15.03.58.jpeg",
+          "brands_kumkum_brand_untitled_folder_5_whatsapp_image_2026-12-31_at_15.03.58_1_.jpeg"
+        ],
+        "description": "Ivory botanical floral print suit framed by soft sage-peach striped borders and matching printed dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%235%0A*Description:*%20Ivory%20botanical%20floral%20print%20suit%20framed%20by%20soft%20sage-peach%20striped%20borders%20and%20matching%20printed%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-6",
+        "number": 6,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_6_whatsapp_image_2027-01-01_at_14.50.45.jpeg",
+          "brands_kumkum_brand_untitled_folder_6_whatsapp_image_2027-01-01_at_14.50.45_1_.jpeg",
+          "brands_kumkum_brand_untitled_folder_6_whatsapp_image_2027-01-01_at_14.50.46.jpeg"
+        ],
+        "description": "Champagne beige silk suit featuring emerald-stone neckline embroidery and a shimmering striped tissue organza dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%236%0A*Description:*%20Champagne%20beige%20silk%20suit%20featuring%20emerald-stone%20neckline%20embroidery%20and%20a%20shimmering%20striped%20tissue%20organza%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-7",
+        "number": 7,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_7_whatsapp_image_2026-12-31_at_18.00.09.jpeg",
+          "brands_kumkum_brand_untitled_folder_7_whatsapp_image_2026-12-31_at_18.00.10.jpeg",
+          "brands_kumkum_brand_untitled_folder_7_whatsapp_image_2026-12-31_at_18.00.14.jpeg"
+        ],
+        "description": "Earthy olive, plum, and slate abstract print suit elevated with bold black beaded floral neckline embroidery and tassel accents.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%237%0A*Description:*%20Earthy%20olive,%20plum,%20and%20slate%20abstract%20print%20suit%20elevated%20with%20bold%20black%20beaded%20floral%20neckline%20embroidery%20and%20tassel%20accents."
+      },
+      {
+        "id": "kumkum-brand-post-8",
+        "number": 8,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.10.07.jpeg",
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.10.08.jpeg",
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.10.08_1_.jpeg"
+        ],
+        "description": "Dusty mauve silk festive suit with delicate floral daman embroidery, zari neckline trim, and striped tissue border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%238%0A*Description:*%20Dusty%20mauve%20silk%20festive%20suit%20with%20delicate%20floral%20daman%20embroidery,%20zari%20neckline%20trim,%20and%20striped%20tissue%20border%20dupatta."
+      },
+      {
+        "id": "kumkum-brand-post-9",
+        "number": 9,
+        "images": [
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.09.58.jpeg",
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.09.58_1_.jpeg",
+          "brands_kumkum_brand_untitled_folder_9_whatsapp_image_2026-12-31_at_20.09.59.jpeg"
+        ],
+        "description": "Soft pistachio-sage jacquard suit with heavy hand-beaded leaf neckline embroidery and shimmering striped scallop-border dupatta.",
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20KUMKUM%20BRAND%0A*Item:*%20Post%20%239%0A*Description:*%20Soft%20pistachio-sage%20jacquard%20suit%20with%20heavy%20hand-beaded%20leaf%20neckline%20embroidery%20and%20shimmering%20striped%20scallop-border%20dupatta."
+      }
+    ]
+  },
+  {
     "id": "devri",
-    "name": "DEVRI",
+    "name": "DEVRI BRAND",
     "monogram": "D",
-    "description": "Devri - premium cotton kurtis, chic tunics, and daily wear collections.",
+    "description": "Devri Brand - premium cotton kurtis, chic tunics, and daily wear collections.",
     "categories": [
       "Kurtis",
       "Contemporary Styles"
@@ -141,7 +377,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_whatsapp_image_2026-06-23_at_16.37.50.jpeg"
         ],
         "description": "Chic daily wear cotton kurti styled with a Mandarin collar and minimal floral prints.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%231%0A*Description:*%20Chic%20daily%20wear%20cotton%20kurti%20styled%20with%20a%20Mandarin%20collar%20and%20minimal%20floral%20prints."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%231%0A*Description:*%20Chic%20daily%20wear%20cotton%20kurti%20styled%20with%20a%20Mandarin%20collar%20and%20minimal%20floral%20prints."
       },
       {
         "id": "devri-post-2",
@@ -152,7 +388,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_2_whatsapp_image_2026-06-23_at_16.41.03.jpeg"
         ],
         "description": "Young ethnic short kurta featuring traditional block print details, perfect for retail turnaround.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%232%0A*Description:*%20Young%20ethnic%20short%20kurta%20featuring%20traditional%20block%20print%20details,%20perfect%20for%20retail%20turnaround."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%232%0A*Description:*%20Young%20ethnic%20short%20kurta%20featuring%20traditional%20block%20print%20details,%20perfect%20for%20retail%20turnaround."
       },
       {
         "id": "devri-post-3",
@@ -163,7 +399,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_3_whatsapp_image_2026-06-23_at_17.53.18_1_.jpeg"
         ],
         "description": "Elegant flared A-line kurti with delicate hand-embroidery details along the neckline.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%233%0A*Description:*%20Elegant%20flared%20A-line%20kurti%20with%20delicate%20hand-embroidery%20details%20along%20the%20neckline."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%233%0A*Description:*%20Elegant%20flared%20A-line%20kurti%20with%20delicate%20hand-embroidery%20details%20along%20the%20neckline."
       },
       {
         "id": "devri-post-4",
@@ -174,7 +410,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_4_whatsapp_image_2026-06-24_at_10.57.01.jpeg"
         ],
         "description": "Boho-chic long tunic kurti in breathable rayon, detailed with adjustable drawstrings.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%234%0A*Description:*%20Boho-chic%20long%20tunic%20kurti%20in%20breathable%20rayon,%20detailed%20with%20adjustable%20drawstrings."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%234%0A*Description:*%20Boho-chic%20long%20tunic%20kurti%20in%20breathable%20rayon,%20detailed%20with%20adjustable%20drawstrings."
       },
       {
         "id": "devri-post-5",
@@ -185,7 +421,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_5_whatsapp_image_2026-06-24_at_12.14.49_1_.jpeg"
         ],
         "description": "Premium modal satin printed kurti in solid pastel base, styled for office and casual wear.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%235%0A*Description:*%20Premium%20modal%20satin%20printed%20kurti%20in%20solid%20pastel%20base,%20styled%20for%20office%20and%20casual%20wear."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%235%0A*Description:*%20Premium%20modal%20satin%20printed%20kurti%20in%20solid%20pastel%20base,%20styled%20for%20office%20and%20casual%20wear."
       },
       {
         "id": "devri-post-6",
@@ -196,7 +432,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_6_whatsapp_image_2026-06-24_at_13.16.37_1_.jpeg"
         ],
         "description": " Jaipuri cotton kurti set with comfortable sizing and high retail appeal.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%236%0A*Description:*%20%20Jaipuri%20cotton%20kurti%20set%20with%20comfortable%20sizing%20and%20high%20retail%20appeal."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%236%0A*Description:*%20%20Jaipuri%20cotton%20kurti%20set%20with%20comfortable%20sizing%20and%20high%20retail%20appeal."
       },
       {
         "id": "devri-post-7",
@@ -207,7 +443,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_7_whatsapp_image_2026-06-24_at_14.19.27.jpeg"
         ],
         "description": "Minimalist linen kurti in ivory, styled with front buttons and side pocket accents.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%237%0A*Description:*%20Minimalist%20linen%20kurti%20in%20ivory,%20styled%20with%20front%20buttons%20and%20side%20pocket%20accents."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%237%0A*Description:*%20Minimalist%20linen%20kurti%20in%20ivory,%20styled%20with%20front%20buttons%20and%20side%20pocket%20accents."
       },
       {
         "id": "devri-post-8",
@@ -218,7 +454,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_8_whatsapp_image_2026-06-24_at_14.20.35.jpeg"
         ],
         "description": "Trendy layered kurti presenting a printed inner slip and a solid outer shrug overlay.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%238%0A*Description:*%20Trendy%20layered%20kurti%20presenting%20a%20printed%20inner%20slip%20and%20a%20solid%20outer%20shrug%20overlay."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%238%0A*Description:*%20Trendy%20layered%20kurti%20presenting%20a%20printed%20inner%20slip%20and%20a%20solid%20outer%20shrug%20overlay."
       },
       {
         "id": "devri-post-9",
@@ -229,7 +465,7 @@ const partnerBrands = [
           "brands_devri_updates_untitled_folder_9_whatsapp_image_2026-06-23_at_14.20.46.jpeg"
         ],
         "description": "Ethnic short kurti featuring modern geometric patterns, popular for boutique updates.",
-        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%0A*Item:*%20Post%20%239%0A*Description:*%20Ethnic%20short%20kurti%20featuring%20modern%20geometric%20patterns,%20popular%20for%20boutique%20updates."
+        "whatsappUrl": "https://wa.me/918874200694?text=Hello%20A%20to%20Z%20a%20Khoobsurat%20Point,%20I%20am%20inquiring%20about%20a%20style%20from%20the%20digital%20lookbook.%0A%0A*Brand:*%20DEVRI%20BRAND%0A*Item:*%20Post%20%239%0A*Description:*%20Ethnic%20short%20kurti%20featuring%20modern%20geometric%20patterns,%20popular%20for%20boutique%20updates."
       }
     ]
   },
